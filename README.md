@@ -1,6 +1,6 @@
 # k-agent-retrieval
 
-K1775 · 检索上下文组装 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1775 · 检索上下文组装 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 RAG 检索上下文预算组装器，按相关度降序贪心装箱文本块并严格遵守最大上下文令牌预算。
 
@@ -11,7 +11,7 @@ RAG 检索上下文预算组装器，按相关度降序贪心装箱文本块并�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import agent_retrieval;`：
 
 ```sh
-k add kense-labs/k-agent-retrieval --version "^0.1.0"
+k add kense-labs/k-agent-retrieval --version "^0.1.1"
 k lock
 k audit
 ```
