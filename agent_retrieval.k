@@ -1,7 +1,7 @@
 namespace agent_retrieval;
 
 import std;
-import .internal.core;
+import .internal.agent_retrieval_core;
 
 struct ContextBundle {
     ok:             bool = false,
@@ -23,7 +23,7 @@ fn assemble_context(scores: const f64[:], chunk_tokens: const i64[:], max_tokens
     }
     for i in 0..n { if chunk_tokens[i] < 1 { return ContextBundle { ok: false, rc: 1, .. }; } }
     var order: i64[16] = [0; 16];
-    core::sort_by_score_desc(scores, order[..], n);
+    agent_retrieval_core::sort_by_score_desc(scores, order[..], n);
     var used:  i64 = 0;
     var cnt:   i64 = 0;
     var top_c: i64 = -1;

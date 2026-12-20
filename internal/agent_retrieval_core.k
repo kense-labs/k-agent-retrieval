@@ -1,4 +1,4 @@
-namespace core;
+namespace agent_retrieval_core;
 
 import std;
 
