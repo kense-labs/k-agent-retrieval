@@ -1,0 +1,8 @@
+{
+  "scope": "RAG 检索上下文预算组装器，按相关度降序贪心装箱文本块并严格遵守最大上下文令牌预算。",
+  "domain": "候选块得分、块令牌长度与上下文总预算共 24 组状态，保证已选块总令牌不超预算。",
+  "mutant": [
+    "    if used + chunk_tokens[idx] <= max_tokens {",
+    "    if used + chunk_tokens[idx] < max_tokens {"
+  ]
+}
